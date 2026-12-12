@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Afjal Hub - Authorized API & Network Inspector",
+  "version": "1.0.0",
+  "description": "Authorized browser session API traffic observer and security metadata recorder for Afjal Hub.",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "webRequest"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Afjal Hub Inspector"
+  }
+}

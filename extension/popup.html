@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Afjal Hub Inspector</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      margin: 0;
+      padding: 16px;
+      width: 320px;
+      background: #FFFFFF;
+      color: #171717;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid #EAEAEA;
+      padding-bottom: 8px;
+    }
+    .badge {
+      background: #FFC928;
+      color: #171717;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 9999px;
+      font-size: 10px;
+    }
+    h2 { font-size: 14px; margin: 0; }
+    p { font-size: 11px; color: #666; margin: 4px 0 12px; }
+    .btn {
+      width: 100%;
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 12px;
+      cursor: pointer;
+      border: 1px solid #EAEAEA;
+      margin-bottom: 8px;
+      transition: all 0.2s;
+    }
+    .btn-primary { background: #FFC928; border-color: #F4B400; color: #171717; }
+    .btn-stop { background: #DC2626; border-color: #DC2626; color: #FFFFFF; }
+    .stats {
+      background: #F8F9FA;
+      border: 1px solid #EAEAEA;
+      border-radius: 8px;
+      padding: 10px;
+      font-size: 12px;
+      margin-bottom: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <span class="badge">AFJAL HUB</span>
+    <h2>API Traffic Inspector</h2>
+  </div>
+  <p>Authorized browser session network observation tool. Auto-redacts sensitive cookies and secrets.</p>
+
+  <div class="stats">
+    <div>Status: <strong id="statusText">Idle</strong></div>
+    <div>Captured APIs: <strong id="count">0</strong></div>
+  </div>
+
+  <button id="toggleBtn" class="btn btn-primary">Start Recording</button>
+  <button id="exportBtn" class="btn">Export Sanitized JSON</button>
+
+  <script src="popup.js"></script>
+</body>
+</html>
